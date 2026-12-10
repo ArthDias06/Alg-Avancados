@@ -13,7 +13,7 @@ int pessoasIrritadas(vector<int> avent, vector<int> clie, int &preco){
         return 0;
     }
     int lim = 0;
-    int menor = avent.size;
+    int menor = avent.size();
     int numIrr = avent.size();
     for(int i = 0; i < avent.size(); i++){
         int j = clie.size();
